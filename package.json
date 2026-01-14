@@ -1,0 +1,27 @@
+{
+  "name": "learnautomation",
+  "version": "1.0.0",
+  "description": "This is a repo for my learning automation",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vananhngo/LearnAutomation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vananhngo/LearnAutomation/issues"
+  },
+  "homepage": "https://github.com/vananhngo/LearnAutomation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
